@@ -1,0 +1,28 @@
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.iws
+*.ipr
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build and Dependencies (Root coverage)
+node_modules/
+target/
+dist/
+dist-ssr/
+build/
+
+# Application Specific
+.artifacts/
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log

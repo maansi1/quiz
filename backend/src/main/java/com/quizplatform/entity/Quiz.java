@@ -1,0 +1,3 @@
+package com.quizplatform.entity;
+import jakarta.persistence.*; import java.time.*;
+@Entity @Table(name="quizzes") public class Quiz { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id; @Column(nullable=false) public String title; @Column(length=3000) public String description; @ManyToOne(fetch=FetchType.EAGER) public Category category; @Enumerated(EnumType.STRING) public Difficulty difficulty=Difficulty.BEGINNER; public int durationMinutes=20; public double passingScore=60; public int maxAttempts=1; @Enumerated(EnumType.STRING) public QuizStatus status=QuizStatus.DRAFT; public String thumbnailUrl; public Instant createdAt=Instant.now(); public Instant updatedAt=Instant.now(); }
