@@ -153,14 +153,14 @@ export const Login = () => {
                   onClick={() => { setEmail('admin@quiznova.dev'); setPassword('Admin@12345'); }}
                   className="text-[10px] font-bold text-slate-400 hover:text-white transition-colors text-left"
                 >
-                  Admin: admin@quiznova.dev
+                  Admin: admin@quiznova.dev / Admin@12345
                 </button>
                 <button
                   type="button"
                   onClick={() => { setEmail('student@quiznova.dev'); setPassword('Student@12345'); }}
                   className="text-[10px] font-bold text-slate-400 hover:text-white transition-colors text-right"
                 >
-                  Student: student@quiznova.dev
+                  Student: student@quiznova.dev / Student@12345
                 </button>
               </div>
             </div>
