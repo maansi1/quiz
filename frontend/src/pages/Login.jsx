@@ -8,8 +8,8 @@ import { AnimatedBackground } from '../components/animation/AnimatedBackground';
 
 export const Login = () => {
   const nav = useNavigate();
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [email, setEmail] = useState('admin@quiznova.dev');
+  const [password, setPassword] = useState('Admin@12345');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -141,6 +141,29 @@ export const Login = () => {
             >
               Sign In to QuizNova
             </Button>
+
+            <div className="flex flex-col gap-3 p-4 rounded-2xl bg-white/[0.02] border border-white/5">
+              <div className="flex justify-between items-center">
+                <span className="text-[10px] font-black uppercase tracking-widest text-slate-500">Demo Access</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => { setEmail('admin@quiznova.dev'); setPassword('Admin@12345'); }}
+                  className="text-[10px] font-bold text-slate-400 hover:text-white transition-colors text-left"
+                >
+                  Admin: admin@quiznova.dev
+                </button>
+                <button
+                  type="button"
+                  onClick={() => { setEmail('student@quiznova.dev'); setPassword('Student@12345'); }}
+                  className="text-[10px] font-bold text-slate-400 hover:text-white transition-colors text-right"
+                >
+                  Student: student@quiznova.dev
+                </button>
+              </div>
+            </div>
           </form>
 
           <div className="mt-12 pt-8 border-t border-white/5 text-center flex flex-col gap-4">
